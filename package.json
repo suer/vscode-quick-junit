@@ -69,6 +69,6 @@
     "@vscode/test-electron": "^4.0.0",
     "@vscode/vsce": "^4.1.1",
     "eslint": "^10.17.0",
-    "typescript": "^5.6.3"
+    "typescript": "^7.1.2"
   }
 }
